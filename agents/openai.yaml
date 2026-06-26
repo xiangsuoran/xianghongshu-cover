@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书封面"
+  short_description: "生成高点击率小红书封面图"
+  default_prompt: "使用 $xiaohongshu-cover 为我的笔记生成高点击率小红书封面方案、带字生图 prompt 和风格变体。"
